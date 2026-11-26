@@ -1,0 +1,156 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Game Lounge YMCA</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one wide hero render, then a two-column contact sheet of angles; click any frame to view it full size.
+   Single dark look on purpose: it matches the neon lounge in the renders. */
+:root{
+  --bg:#0c0a1a; --panel:#15122a; --line:#2a2546; --fg:#ece9f7; --muted:#a39fbf;
+  --cyan:#3fe0ff; --magenta:#ff4fb0;
+  --display:"Chakra Petch", "Space Grotesk", system-ui, sans-serif;
+  --body:"Inter", system-ui, -apple-system, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  color-scheme:dark;
+}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));display:grid;gap:40px}
+header{display:grid;gap:10px;max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0;text-wrap:balance}
+h1 span{color:var(--magenta)}
+header p{margin:0;color:var(--muted)}
+.ask{display:grid;gap:8px;border-left:2px solid var(--magenta);padding-left:14px;color:var(--fg)}
+.ask ul{margin:0;padding-left:18px;color:var(--muted)}
+figure{margin:0;display:grid;gap:12px;min-width:0}
+.frame{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--panel);cursor:zoom-in}
+.frame img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s ease}
+.frame:hover img{transform:scale(1.015)}
+.frame:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+figcaption{display:grid;gap:4px}
+.cap-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px}
+figcaption h2{font-family:var(--display);font-weight:500;font-size:20px;margin:0}
+.lens{font-family:var(--mono);font-size:12px;color:var(--cyan);white-space:nowrap}
+figcaption p{margin:0;color:var(--muted);max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+@media (max-width:720px){.grid{grid-template-columns:1fr}}
+footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);width:100%}
+dialog::backdrop{background:rgba(6,5,14,.92)}
+dialog img{width:100%;height:auto;border-radius:4px;display:block}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 2px;color:var(--fg);font-family:var(--mono);font-size:13px}
+dialog button{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:6px 12px;cursor:pointer}
+dialog button:focus-visible{outline:2px solid var(--cyan)}
+@media (prefers-reduced-motion:reduce){.frame img{transition:none}}
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Game Lounge <span>YMCA</span></h1>
+    <p>A shared space for friends to play games together: a modern gaming lounge that should still feel warm and welcoming for young people. This is the first colour and lighting pass, seen from eight angles.</p>
+    <div class="ask">
+      <strong>What feedback helps most</strong>
+      <ul>
+        <li>Does it feel welcoming, or too dark or too neon?</li>
+        <li>Do the teal sofas and pastel floor cushions suit the people who'll use it?</li>
+        <li>Which area would you want to hang out in, and which feels off?</li>
+      </ul>
+    </div>
+  </header>
+
+  <figure>
+    <button class="frame" data-full="img/01_overview.jpg" data-title="Overview" aria-label="Open overview full size">
+      <img src="img/01_overview.jpg" alt="Elevated view across the whole lounge: console booths at the back, cushion area in the middle, dining table, card table and vending machine in front">
+    </button>
+    <figcaption>
+      <div class="cap-top"><h2>Overview</h2><span class="lens">24 mm · high corner</span></div>
+      <p>The whole floor at once. Console booths at the back, the floor-cushion lounge in the middle, and the snack and table zone at the front.</p>
+    </figcaption>
+  </figure>
+
+  <div class="grid">
+    <figure>
+      <button class="frame" data-full="img/02_consolebooth.jpg" data-title="Console booth" aria-label="Open console booth full size">
+        <img src="img/02_consolebooth.jpg" alt="View from a booth sofa toward a TV with a gradient screen on a white stand with game controllers">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Console booth</h2><span class="lens">24 mm · seated eye height</span></div>
+        <p>What a player sees from the sofa: TV glow, white stand with a magenta underglow, and oak partitions on each side.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <button class="frame" data-full="img/02b_consolebooth_wide.jpg" data-title="Console booth, wide" aria-label="Open wide console booth full size">
+        <img src="img/02b_consolebooth_wide.jpg" alt="The same booth from further back, showing the whole teal sofa, the white TV stand and the TV between oak partitions">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Console booth, wide</h2><span class="lens">20 mm · pulled back</span></div>
+        <p>Same direction as the booth shot, pulled back to show the full sofa and TV stand together. The partition nearest the camera is hidden for this view.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <button class="frame" data-full="img/03_lounge.jpg" data-title="Cushion lounge" aria-label="Open cushion lounge full size">
+        <img src="img/03_lounge.jpg" alt="Pastel floor cushions on a carpet facing a large TV">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Cushion lounge</h2><span class="lens">24 mm · standing</span></div>
+        <p>Casual group play on floor cushions in coral, mustard, mint, lilac and sky blue, set on indigo and teal carpets.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <button class="frame" data-full="img/04_diningcards.jpg" data-title="Dining and card tables" aria-label="Open dining and card tables full size">
+        <img src="img/04_diningcards.jpg" alt="Oak dining table with mint and coral chairs and snack plates, card table and two wooden figures behind">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Dining &amp; card tables</h2><span class="lens">24 mm · standing</span></div>
+        <p>The snack break and board-game corner, with a tablet on the stand for picking games. Warm hanging lights keep it softer than the screen areas.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <button class="frame" data-full="img/05_vendingsnacks.jpg" data-title="Vending machine" aria-label="Open vending machine full size">
+        <img src="img/05_vendingsnacks.jpg" alt="Violet vending machine with lit shelves of drinks and snacks">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Vending machine</h2><span class="lens">20 mm · standing</span></div>
+        <p>Violet body with a lit interior, cyan screens and magenta buttons. It's the brightest colour accent in the room.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <button class="frame" data-full="img/06_walkthrough.jpg" data-title="Walk-through" aria-label="Open walk-through full size">
+        <img src="img/06_walkthrough.jpg" alt="Eye-level view from the vending machine across the dining table toward the lounge and booths">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Walk-through</h2><span class="lens">20 mm · standing eye height</span></div>
+        <p>Roughly what someone sees when they walk in: tables up front, cushions and screens beyond.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <button class="frame" data-full="img/07_floorplan.jpg" data-title="Floor plan" aria-label="Open floor plan full size">
+        <img src="img/07_floorplan.jpg" alt="Top-down view of the full layout: six booth sofas on the left, two cushion carpets in the middle, tables and vending machine on the right">
+      </button>
+      <figcaption>
+        <div class="cap-top"><h2>Floor plan</h2><span class="lens">orthographic · top-down</span></div>
+        <p>The full layout from above, useful for comments on zoning and colour balance between areas.</p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <footer>Work in progress: there are no walls or ceiling yet, so the room reads as an open floor. Click any image to see it full size.</footer>
+</div>
+
+<dialog id="viewer" aria-label="Full-size render">
+  <div class="bar"><span id="viewer-title"></span><button id="viewer-close" type="button">Close</button></div>
+  <img id="viewer-img" alt="">
+</dialog>
+
+<script>
+const dlg=document.getElementById('viewer'), img=document.getElementById('viewer-img'), ttl=document.getElementById('viewer-title');
+document.querySelectorAll('.frame').forEach(b=>b.addEventListener('click',()=>{
+  img.src=b.dataset.full; img.alt=b.querySelector('img').alt; ttl.textContent=b.dataset.title;
+  if(dlg.showModal) dlg.showModal();
+}));
+document.getElementById('viewer-close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
+</script>
+
+</body></html>
